@@ -1,18 +1,34 @@
-[![Thomas Ventuirni - venturini.codes](./images/header.jpeg)](https://thomasventurini.com)
+[![Thomas Venturini – venturini.codes](./images/header.png)](https://venturini.codes)
 
-![GitHub Views](https://komarev.com/ghpvc/?username=tjventurini&color=0088cc)
-![PHP](https://img.shields.io/badge/PHP-Professional-0088cc?logo=php)
-[![Twitter](https://img.shields.io/badge/Twitter-Follow%20me-0088cc?logo=twitter)](https://thomasventurini.com)
-[![Blog](https://img.shields.io/badge/Blog-Read-0088cc)](https://thomasventurini.com)
-[![YouTube](https://img.shields.io/badge/YouTube-Follow%20me-0088cc?logo=youtube)](https://www.youtube.com/channel/UChUOhfzTGv3vE6B9tJ6g9Eg)
+[![Blog](https://img.shields.io/badge/Blog-Read-1078E0)](https://thomasventurini.com)
+[![YouTube](https://img.shields.io/badge/YouTube-Follow-1078E0?logo=youtube&logoColor=white)](https://www.youtube.com/channel/UChUOhfzTGv3vE6B9tJ6g9Eg)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-1078E0?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tjventurini/)
 
-Hey there 👋
+Hey 👋 I'm Thomas, founder of [venturini.codes](https://venturini.codes) in Vienna 🇦🇹.
+I build web products and self-hosted tools.
 
-I'm Thomas Venturini, a software developer from **[Austria 🇦🇹](https://en.wikipedia.org/wiki/Austria)**, founder of [venturini.codes](https://venturini.codes) and blogging at [thomasventurini.com](https://thomasventurini.com). I'm interested in web and game development.
+## 🍽️ Building now
 
-# 📬 Get in touch
+**[Aufgetischt](https://restaurants.venturini.codes)**: websites for restaurants, with a CMS
+made for restaurant owners.
 
-* Web: [thomasventurini.com](https://thomasventurini.com)
-* LinkedIn: [linkedin.com/in/tjventurini](https://www.linkedin.com/in/tjventurini/)
-* Twitter: [@tjventurini](https://twitter.com/tjventurini)
-* YouTube: [Thomas Venturini's Channel](https://www.youtube.com/channel/UChUOhfzTGv3vE6B9tJ6g9Eg)
+## 🛠️ Toolbox
+
+Docker Compose setups I use in production:
+[WordPress](https://github.com/tjventurini/wordpress-setup) ·
+[Passbolt](https://github.com/tjventurini/passbolt-setup) ·
+[Uptime Kuma](https://github.com/tjventurini/uptime-kuma-setup) ·
+[Mixpost](https://github.com/tjventurini/mixpost-setup) ·
+[Keycloak](https://github.com/tjventurini/keycloak-setup) ·
+[LinkStack](https://github.com/tjventurini/linkstack-setup)
+
+Small tools:
+[Truth Tables](https://github.com/tjventurini/truth-tables) ([live](https://truth-table.venturini.codes)) ·
+[My IP Address](https://github.com/tjventurini/my-ip-address) ([live](https://ip.venturini.codes))
+
+## 📬 Get in touch
+
+- Web: [venturini.codes](https://venturini.codes)
+- Blog: [thomasventurini.com](https://thomasventurini.com)
+- LinkedIn: [linkedin.com/in/tjventurini](https://www.linkedin.com/in/tjventurini/)
+- YouTube: [Thomas Venturini](https://www.youtube.com/channel/UChUOhfzTGv3vE6B9tJ6g9Eg)
