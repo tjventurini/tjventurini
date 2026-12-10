@@ -1,4 +1,4 @@
-[![Thomas Venturini – venturini.codes](./images/header.png)](https://venturini.codes)
+[![Thomas Venturini – venturini.codes](./images/banner.png)](https://venturini.codes)
 
 [![Blog](https://img.shields.io/badge/Blog-Read-1078E0)](https://thomasventurini.com)
 [![YouTube](https://img.shields.io/badge/YouTube-Follow-1078E0?logo=youtube&logoColor=white)](https://www.youtube.com/channel/UChUOhfzTGv3vE6B9tJ6g9Eg)
